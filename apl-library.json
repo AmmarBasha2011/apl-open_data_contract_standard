@@ -1,0 +1,20 @@
+{
+  "name": "open_data_contract_standard",
+  "package": "open-data-contract-standard",
+  "version": "1.0.0",
+  "title": "مكتبة open_data_contract_standard — مكتبة open_data_contract_standard للغة APL للغة APL",
+  "description": "مكتبة open_data_contract_standard للغة APL. كلمات عربية للغة APL تلف حزمة open_data_contract_standard.",
+  "entry": "open_data_contract_standard_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "open-data-contract-standard"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "open_data_contract_standard"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-open_data_contract_standard"
+}
