@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة open_data_contract_standard للغة APL
 
 مكتبة open_data_contract_standard للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `open_data_contract_standard`.
